@@ -1,0 +1,9 @@
+.env
+graphrag_kb/
+documents/
+progress.json
+faiss.index
+faiss_meta.pkl
+graph.graphml
+*.pyc
+__pycache__/
